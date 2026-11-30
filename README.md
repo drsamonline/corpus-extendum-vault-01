@@ -21,3 +21,11 @@ books/<slug>/    <slug>.pdf · <slug>.epub · <slug>.txt · cover.jpg · meta.js
 Files arrive through the ingest script in the library repo. A sealed vault is read-only for good. If a record's rights basis is wrong, open an issue on the library — the fix is a commit to `meta.json` and one line removed from `index.txt`.
 
 Every book here is public domain in India and the United States. Text from Standard Ebooks (CC0 editions), the Gutenberg mirror, or archive.org; PDFs typeset by us; covers as credited per record.
+
+---
+
+## Support
+
+**Sponsor:** [GitHub Sponsors](https://github.com/sponsors/drsamonline) · [Ko-fi](https://ko-fi.com/matneo) · [PayPal](https://paypal.me/drsohilmomin?locale.x=en_GB&country.x=IN) · [books](https://www.amazon.com/stores/author/B08ZT331LY/allbooks) · UPI `drsohilboi@ybl` — free, offline, no account
+
+Nothing is gated behind it: no accounts, no tracking.
