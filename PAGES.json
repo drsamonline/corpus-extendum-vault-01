@@ -1,0 +1,7 @@
+{
+  "_what": "This repository's own statement about its web surfaces, read by forge's tools/page-guard.py.",
+  "site": false,
+  "why": "Pages caps a site at 1 GB and this vault is built to reach 2.5 GB, so it publishes no website on purpose.",
+  "declared": "2026-12-01",
+  "by": "forge cycle (page-guard declared-no-site rule)"
+}
