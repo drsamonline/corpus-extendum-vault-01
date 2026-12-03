@@ -1,5 +1,11 @@
 # corpus-extendum-vault-01
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="corpus-extendum-vault-01 — Book storage for Corpus Extendum — public-domain books as PDF, EPUB, text and records, built to reach 2.5 GB where a Pages site cannot." width="100%">
+</p>
+<!-- visual:end -->
+
 Storage for [Corpus Extendum](https://github.com/drsamonline/corpus-extendum), the public-domain library.
 
 **State:** open · 43 books · 146.8 MB · cap 600 books / 2.5 GB
