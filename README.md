@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="corpus-extendum-vault-01 — Book storage for Corpus Extendum — public-domain books as PDF, EPUB, text and records, built to reach 2.5 GB where a Pages site cannot." width="100%">
+  <img src="assets/readme/card.svg" alt="corpus-extendum-vault-01: Book storage for Corpus Extendum - public-domain books as PDF, EPUB, text and records, built to reach 2.5 GB where a Pages site cannot." width="100%">
 </p>
 <!-- visual:end -->
 
