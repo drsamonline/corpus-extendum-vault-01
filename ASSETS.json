@@ -1,0 +1,1104 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/a-connecticut-yankee/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/a-tale-of-two-cities/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/alice-in-wonderland/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/around-the-world-in-eighty-days/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/bleak-house/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/captains-courageous/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/chekhov-short-fiction/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/david-copperfield/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/dr-jekyll-and-mr-hyde/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/dracula/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/dubliners/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/emerson-essays/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/emma/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/epictetus-discourses/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/epictetus-short-works/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/father-brown/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/five-children-and-it/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/frankenstein/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/gitanjali/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/goody-two-shoes/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/great-expectations/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/gullivers-travels/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/huckleberry-finn/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/jane-eyre/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/just-so-stories/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/keats-poems/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/kidnapped/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/kim/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/king-solomons-mines/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/leaves-of-grass/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/leviathan/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/lord-jim/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/mansfield-park/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/meditations/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/moby-dick/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/northanger-abbey/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/nostromo/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/oliver-twist/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/on-liberty/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/persuasion/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/plato-dialogues/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/pride-and-prejudice/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/sense-and-sensibility/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/sherlock-holmes/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/souls-of-black-folk/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/tao-te-ching/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-age-of-innocence/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-awakening/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-black-arrow/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-duel/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-first-men-in-the-moon/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-hound-of-the-baskervilles/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-invisible-man/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-island-of-doctor-moreau/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-last-man/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-lost-world/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-moonstone/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-picture-of-dorian-gray/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-prophet/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-return-of-sherlock-holmes/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-room-in-the-dragon-volant/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-scarlet-letter/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-secret-agent/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-secret-garden/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-song-celestial/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-tenant-of-wildfell-hall/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-time-machine/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-war-of-the-worlds/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-wind-in-the-willows/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-wisdom-of-father-brown/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/the-woman-in-white/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/three-men-in-a-boat/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/through-the-looking-glass/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/treasure-island/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/uncle-silas/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/under-western-eyes/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/villette/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/walden/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/wuthering-heights/cover.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or card this project ships"
+    },
+    {
+      "path": "books/a-connecticut-yankee/a-connecticut-yankee.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/a-tale-of-two-cities/a-tale-of-two-cities.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/alice-in-wonderland/alice-in-wonderland.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/around-the-world-in-eighty-days/around-the-world-in-eighty-days.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/bleak-house/bleak-house.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/captains-courageous/captains-courageous.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/david-copperfield/david-copperfield.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/dr-jekyll-and-mr-hyde/dr-jekyll-and-mr-hyde.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/dracula/dracula.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/dubliners/dubliners.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/emerson-essays/emerson-essays.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/emma/emma.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/epictetus-discourses/epictetus-discourses.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/epictetus-short-works/epictetus-short-works.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/father-brown/father-brown.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/five-children-and-it/five-children-and-it.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/frankenstein/frankenstein.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/gitanjali/gitanjali.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/goody-two-shoes/goody-two-shoes.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/great-expectations/great-expectations.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/gullivers-travels/gullivers-travels.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/huckleberry-finn/huckleberry-finn.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/jane-eyre/jane-eyre.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/just-so-stories/just-so-stories.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/keats-poems/keats-poems.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/kidnapped/kidnapped.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/kim/kim.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/king-solomons-mines/king-solomons-mines.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/leaves-of-grass/leaves-of-grass.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/leviathan/leviathan.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/lord-jim/lord-jim.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/mansfield-park/mansfield-park.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/meditations/meditations.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/moby-dick/moby-dick.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/northanger-abbey/northanger-abbey.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/nostromo/nostromo.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/oliver-twist/oliver-twist.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/on-liberty/on-liberty.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/persuasion/persuasion.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/pride-and-prejudice/pride-and-prejudice.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/sense-and-sensibility/sense-and-sensibility.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/sherlock-holmes/sherlock-holmes.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/souls-of-black-folk/souls-of-black-folk.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/tao-te-ching/tao-te-ching.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-age-of-innocence/the-age-of-innocence.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-awakening/the-awakening.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-black-arrow/the-black-arrow.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-duel/the-duel.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-first-men-in-the-moon/the-first-men-in-the-moon.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-hound-of-the-baskervilles/the-hound-of-the-baskervilles.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-invisible-man/the-invisible-man.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-island-of-doctor-moreau/the-island-of-doctor-moreau.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-last-man/the-last-man.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-lost-world/the-lost-world.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-moonstone/the-moonstone.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-picture-of-dorian-gray/the-picture-of-dorian-gray.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-prophet/the-prophet.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-return-of-sherlock-holmes/the-return-of-sherlock-holmes.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-room-in-the-dragon-volant/the-room-in-the-dragon-volant.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-scarlet-letter/the-scarlet-letter.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-secret-agent/the-secret-agent.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-secret-garden/the-secret-garden.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-song-celestial/the-song-celestial.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-tenant-of-wildfell-hall/the-tenant-of-wildfell-hall.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-time-machine/the-time-machine.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-war-of-the-worlds/the-war-of-the-worlds.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-wind-in-the-willows/the-wind-in-the-willows.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-wisdom-of-father-brown/the-wisdom-of-father-brown.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/the-woman-in-white/the-woman-in-white.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/three-men-in-a-boat/three-men-in-a-boat.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/through-the-looking-glass/through-the-looking-glass.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/treasure-island/treasure-island.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/uncle-silas/uncle-silas.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/under-western-eyes/under-western-eyes.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/villette/villette.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/walden/walden.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    },
+    {
+      "path": "books/wuthering-heights/wuthering-heights.pdf",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "a book shipped as a PDF"
+    }
+  ]
+}
