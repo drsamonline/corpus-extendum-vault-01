@@ -1,0 +1,7 @@
+{
+  "_what": "This repository's own statement about its web surfaces, read by forge's tools/page-guard.py.",
+  "site": false,
+  "why": "Book storage, not a site: 43 public-domain books as PDF, EPUB, text and records, 243 MB today and built to reach 2.5 GB - and GitHub Pages caps a published site at 1 GB. The library serves these files through jsDelivr and raw.githubusercontent.com. The tree holds book files, an index and a manifest, no source and no .html, so there is no page of ours to publish.",
+  "declared": "2026-12-22",
+  "by": "forge cycle (page-guard declared-no-site rule, WORKLIST row 14)"
+}
